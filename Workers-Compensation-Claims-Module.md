@@ -1,6 +1,7 @@
 `<p>Claim Ruler software has been designed to handle  the most demanding <a href="http://claimruler.com/workers-compensation"><strong>Workers  Compensation Claims Software</strong></a> needs. It has full support for both ICD9 and ICD10  codes to be able to work with legacy systems and new implementations. It is  also fully able to handle integrations with Medical Bill Review such as Strata Care  and other needs of Third-Party  Administrators. Claim  Ruler&trade;&nbsp;Software is cloud based, user-friendly, claims  management software designed specifically and&nbsp;only&nbsp;for the insurance  industry. With feedback from key industry partners we have developed the most  advanced and streamlined system available.<br>
   <br>
   A new process or piece of software can often  complicate a business because it is not custom-tailored for that business. <strong><a href="http://claimruler.com/why-claim-ruler">Claim Ruler</a></strong> Software is unlike any piece of  software designed before because it was made specifically for this business and  nothing else. As an infinitely scalable solution we can help you better respond  to everyday business growth as well as the largest catastrophes. &nbsp;Contact  us today for a Free Demonstration to see how we can help streamline your business! <br>
+![](http://claimruler.com/wp-content/uploads/2015/01/homepage1.jpg)
   <br>
   <strong>Key Features of Workers  Compensation&nbsp;Module</strong><br>
   <br>
